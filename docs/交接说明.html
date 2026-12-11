@@ -20,7 +20,7 @@
     .table{width:100%;border-collapse:collapse;background:var(--panel)}.table th,.table td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}.table th{color:var(--pale);font-weight:600;width:23%}
     pre{white-space:pre-wrap;word-break:break-all;background:#00140d;border:1px solid var(--line);padding:18px 20px;overflow:auto;color:#dff5e5;font-size:14px}
     .check{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.check li{padding:14px 16px;border:1px solid var(--line);background:var(--panel)}.check li::before{content:"✓";color:var(--accent);font-weight:800;margin-right:10px}
-    .asset{display:grid;grid-template-columns:1fr 250px;gap:32px;align-items:start}.preview{height:440px;background:var(--panel) url('../live-clip-packaging/assets/feixiang_dark_plate.png') center/cover;position:relative;border:1px solid var(--line);overflow:hidden}.preview img{width:100%;height:100%;object-fit:contain}
+    .asset{display:grid;grid-template-columns:1fr 250px;gap:32px;align-items:start}.preview{height:440px;background:var(--panel) url('https://raw.githubusercontent.com/zijian1860/feixiang-live-clip-packaging/main/live-clip-packaging/assets/feixiang_dark_plate.png') center/cover;position:relative;border:1px solid var(--line);overflow:hidden}.preview img{width:100%;height:100%;object-fit:contain}
     footer{border-top:1px solid var(--line);color:var(--muted);padding:27px 0 45px;font-size:14px}
     @media(max-width:760px){header{padding:48px 0}.wrap{padding:0 20px}.grid,.flow,.check,.asset{grid-template-columns:1fr}.preview{height:430px}.table th{width:32%}}
   </style>
@@ -30,7 +30,7 @@
     <span class="eyebrow">FEIXIANG · HANDOFF GUIDE</span>
     <h1>把一场直播，做成四条能独立传播的短片。</h1>
     <p class="lede">这份说明交接飞象老师直播回放切片的选题、剪辑、包框、声音与官网引流规则。先保证老师真的说清楚了，再让封面和节奏帮助观众听进去。</p>
-    <div class="actions"><a class="button primary" href="../live-clip-packaging/SKILL.md">查看 Codex Skill</a><a class="button" href="../live-clip-packaging/references/feixiang-workflow.md">查看详细工作流</a></div>
+    <div class="actions"><a class="button primary" href="https://github.com/zijian1860/feixiang-live-clip-packaging/blob/main/live-clip-packaging/SKILL.md">查看 Codex Skill</a><a class="button" href="https://github.com/zijian1860/feixiang-live-clip-packaging/blob/main/live-clip-packaging/references/feixiang-workflow.md">查看详细工作流</a></div>
     <div class="meta"><span><b>成片目标</b>　约 4 条 / 场</span><span><b>单条时长</b>　≤ 3 分钟</span><span><b>官网提示</b>　仅最后 30 秒</span></div>
   </div></header>
   <main class="wrap">
@@ -59,16 +59,16 @@
       <div class="asset"><div>
         <div class="quote">AI 工作坊完整直播回放在<br>飞象老师官网左侧「<em>飞象学院</em>」内定期更新。</div>
         <p>封面及视频前段保持原包框。倒数 30 秒时，横版画面下方弹出左对齐的直线提示框，顶部带小尖角；一直显示到片尾。没有“视频”标签，也没有额外箭头。</p>
-        <p>使用仓库中的 <a href="../live-clip-packaging/assets/feixiang_replay_cta_942x1672.png">透明叠层 PNG</a>，或使用下面的脚本对已完成的竖版片子添加：</p>
+        <p>使用仓库中的 <a href="https://raw.githubusercontent.com/zijian1860/feixiang-live-clip-packaging/main/live-clip-packaging/assets/feixiang_replay_cta_942x1672.png">透明叠层 PNG</a>，或使用下面的脚本对已完成的竖版片子添加：</p>
         <pre>python3 live-clip-packaging/scripts/apply_replay_cta.py 原版.mp4 官网提示版.mp4</pre>
         <p>需要 ffmpeg 与 ffprobe。脚本按成片时长计算弹出时间，复制原音轨，并核对输出时长。</p>
-      </div><div class="preview" aria-label="官网提示叠层示意"><img src="../live-clip-packaging/assets/feixiang_replay_cta_942x1672.png" alt="飞象学院官网提示框，位于竖版画面下方"></div></div>
+      </div><div class="preview" aria-label="官网提示叠层示意"><img src="https://raw.githubusercontent.com/zijian1860/feixiang-live-clip-packaging/main/live-clip-packaging/assets/feixiang_replay_cta_942x1672.png" alt="飞象学院官网提示框，位于竖版画面下方"></div></div>
     </section>
     <section><h2>04 · 接手前拿到这些素材</h2>
       <ul class="check"><li>本期完整直播视频和授权范围</li><li>四条目标选题或负责人的确认意见</li><li>飞象老师标志与本期嘉宾信息</li><li>可使用的轻电子配乐与结尾音效</li><li>已确认的包框与字幕样式</li><li>成片、字幕、封面和选题表的交付位置</li></ul>
       <p style="color:var(--muted);margin-top:22px">仓库只存 skill、通用设计素材和说明，不存原直播视频、嘉宾肖像、付费音乐、账号或凭据。实际制作要以本期用户确认的选题、标题和素材授权为准。</p>
     </section>
   </main>
-  <footer><div class="wrap">飞象老师直播回放切片 · 交接说明　|　<a href="../README.md">返回仓库说明</a></div></footer>
+  <footer><div class="wrap">飞象老师直播回放切片 · 交接说明　|　<a href="https://github.com/zijian1860/feixiang-live-clip-packaging">返回仓库说明</a></div></footer>
 </body>
 </html>

@@ -1,10 +1,10 @@
 # 飞象老师直播回放切片 Skill
 
-把 90 分钟左右的直播回放整理为四条可独立传播的竖版短视频。仓库包含 Codex skill、已确认的深绿包框素材、最后 30 秒的「飞象学院」提示叠层，以及给接手同事看的 [HTML 交接说明](docs/交接说明.html)。
+把 90 分钟左右的直播回放整理为四条可独立传播的竖版短视频。仓库包含 Codex skill、已确认的深绿包框素材、最后 30 秒的「飞象学院」提示叠层，以及给接手同事看的 [在线 HTML 交接说明](https://zijian1860.github.io/feixiang-live-clip-packaging/)。
 
 ## 接手方式
 
-1. 阅读 [HTML 交接说明](docs/交接说明.html) 和 [skill 入口](live-clip-packaging/SKILL.md)。
+1. 阅读 [在线 HTML 交接说明](https://zijian1860.github.io/feixiang-live-clip-packaging/) 和 [skill 入口](live-clip-packaging/SKILL.md)。
 2. 将 `live-clip-packaging` 文件夹复制到本机 `~/.codex/skills/`，然后在新会话里使用 `$live-clip-packaging`。
 3. 向项目负责人取得本期的原直播视频、品牌标志、已授权配乐及既有包框成片；这些媒体文件不在仓库中。
 
